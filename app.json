@@ -9,9 +9,11 @@
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
+      "package": "com.jusippayls.reaksyonNitibo",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.jusippayls.reaksyonNitibo",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
